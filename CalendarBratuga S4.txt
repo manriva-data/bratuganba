@@ -1652,4 +1652,10 @@ lakers x pelicans
 
 PLAY-IN OESTE 9x10:
 thunder x jazz
+
+PLAY-IN LESTE VAGA 8:
+heat x hawks
+
+PLAY-IN OESTE VAGA 8:
+lakers x thunder
 # === EVENTOS DINAMICOS BRATUGA: FIM ===
