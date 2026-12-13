@@ -1579,3 +1579,77 @@ Jazz x TrailBlazers
 
 CUP fim:
 TrailBlazers x Bulls
+
+# === EVENTOS DINAMICOS BRATUGA: INICIO ===
+# MPT 1
+EVENTO MPT 1.1:
+cavaliers x celtics
+hornets x nuggets
+spurs x clippers
+
+# MPT 2
+EVENTO MPT 2.1:
+cavaliers x nuggets
+celtics x clippers
+hornets x spurs
+
+# MPT 3
+EVENTO MPT 3.1:
+cavaliers x clippers
+nuggets x spurs
+celtics x hornets
+
+# MPT 4
+EVENTO MPT 4.1:
+cavaliers x spurs
+clippers x hornets
+nuggets x celtics
+
+# MPT 5
+EVENTO MPT 5.1:
+cavaliers x hornets
+spurs x celtics
+clippers x nuggets
+
+# MPT 6
+EVENTO MPT 6.1:
+celtics x cavaliers
+nuggets x hornets
+clippers x spurs
+
+# MPT 7
+EVENTO MPT 7.1:
+nuggets x cavaliers
+clippers x celtics
+spurs x hornets
+
+# MPT 8
+EVENTO MPT 8.1:
+clippers x cavaliers
+spurs x nuggets
+hornets x celtics
+
+# MPT 9
+EVENTO MPT 9.1:
+spurs x cavaliers
+hornets x clippers
+celtics x nuggets
+
+# MPT 10
+EVENTO MPT 10.1:
+hornets x cavaliers
+celtics x spurs
+nuggets x clippers
+
+PLAY-IN LESTE 7x8:
+pistons x heat
+
+PLAY-IN LESTE 9x10:
+hawks x bucks
+
+PLAY-IN OESTE 7x8:
+lakers x pelicans
+
+PLAY-IN OESTE 9x10:
+thunder x jazz
+# === EVENTOS DINAMICOS BRATUGA: FIM ===
