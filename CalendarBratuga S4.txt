@@ -1583,63 +1583,63 @@ TrailBlazers x Bulls
 # === EVENTOS DINAMICOS BRATUGA: INICIO ===
 # MPT 1
 EVENTO MPT 1.1:
-cavaliers x celtics
-hornets x nuggets
-spurs x clippers
+hornets x cavaliers
+clippers x celtics
+nuggets x spurs
 
 # MPT 2
 EVENTO MPT 2.1:
-cavaliers x nuggets
-celtics x clippers
-hornets x spurs
+clippers x cavaliers
+spurs x hornets
+celtics x nuggets
 
 # MPT 3
 EVENTO MPT 3.1:
-cavaliers x clippers
-nuggets x spurs
+cavaliers x spurs
+nuggets x clippers
 celtics x hornets
 
 # MPT 4
 EVENTO MPT 4.1:
-cavaliers x spurs
-clippers x hornets
-nuggets x celtics
+nuggets x cavaliers
+spurs x celtics
+hornets x clippers
 
 # MPT 5
 EVENTO MPT 5.1:
-cavaliers x hornets
-spurs x celtics
-clippers x nuggets
+celtics x cavaliers
+hornets x nuggets
+clippers x spurs
 
 # MPT 6
 EVENTO MPT 6.1:
-celtics x cavaliers
-nuggets x hornets
-clippers x spurs
+cavaliers x hornets
+celtics x clippers
+spurs x nuggets
 
 # MPT 7
 EVENTO MPT 7.1:
-nuggets x cavaliers
-clippers x celtics
-spurs x hornets
+cavaliers x clippers
+hornets x spurs
+nuggets x celtics
 
 # MPT 8
 EVENTO MPT 8.1:
-clippers x cavaliers
-spurs x nuggets
+spurs x cavaliers
+clippers x nuggets
 hornets x celtics
 
 # MPT 9
 EVENTO MPT 9.1:
-spurs x cavaliers
-hornets x clippers
-celtics x nuggets
+cavaliers x nuggets
+celtics x spurs
+clippers x hornets
 
 # MPT 10
 EVENTO MPT 10.1:
-hornets x cavaliers
-celtics x spurs
-nuggets x clippers
+cavaliers x celtics
+nuggets x hornets
+spurs x clippers
 
 PLAY-IN LESTE 7x8:
 pistons x heat
