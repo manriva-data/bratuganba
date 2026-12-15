@@ -1658,4 +1658,28 @@ heat x hawks
 
 PLAY-IN OESTE VAGA 8:
 lakers x thunder
+
+R1 LESTE S1 J1:
+pacers x heat
+
+R1 LESTE S2 J1:
+knicks x bulls
+
+R1 LESTE S3 J1:
+raptors x magic
+
+R1 LESTE S4 J1:
+wizards x pistons
+
+R1 OESTE S1 J1:
+kings x lakers
+
+R1 OESTE S2 J1:
+warriors x suns
+
+R1 OESTE S3 J1:
+mavericks x rockets
+
+R1 OESTE S4 J1:
+trailblazers x pelicans
 # === EVENTOS DINAMICOS BRATUGA: FIM ===
