@@ -1730,4 +1730,28 @@ rockets x mavericks
 
 R1 OESTE S4 J3:
 pelicans x trailblazers
+
+R1 LESTE S1 J4:
+heat x pacers
+
+R1 LESTE S2 J4:
+bulls x knicks
+
+R1 LESTE S3 J4:
+magic x raptors
+
+R1 LESTE S4 J4:
+pistons x wizards
+
+R1 OESTE S1 J4:
+lakers x kings
+
+R1 OESTE S2 J4:
+suns x warriors
+
+R1 OESTE S3 J4:
+rockets x mavericks
+
+R1 OESTE S4 J4:
+pelicans x trailblazers
 # === EVENTOS DINAMICOS BRATUGA: FIM ===
